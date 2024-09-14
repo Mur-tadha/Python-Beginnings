@@ -1,0 +1,43 @@
+
+---------------------------------------------------------------------------------------------------------
+print("Heloo World!)
+
+What is wrong with this code:
+1-Mising double quote.   2-It has to be single quote. 
+3-You don't need quotes. 4-Nothing wrong with this code.
+
+
+---------------------------------------------------------------------------------------------------------
+for i in range(3)
+	print(i)
+
+What is wrong with this code:
+1-Mising a colon.      2-You need double quotes to print (i). 
+3-You can't print (i). 4-Nothing wrong with this code.
+
+---------------------------------------------------------------------------------------------------------
+if variable = 3:
+	print(variable)
+
+What is wrong with this code:
+1-The (if) need to be (If).      2-You need two equal sign (==). 
+3-It has to be a semi colon.     4-Nothing wrong with this code.
+
+---------------------------------------------------------------------------------------------------------
+while true:
+	print("Hello World")
+
+What is wrong with this code:
+1-It has to be a semi colon.      2-You need a single quote to print. 
+3-true need be (True).            4-Nothing wrong with this code.
+
+---------------------------------------------------------------------------------------------------------
+import random
+random_number = random.randint(1, 3)
+
+What is wrong with this code:
+1-It has to be random.choice(1,3).      2-You can't save random number as variable. 
+3-You must import random as randint.   4-Nothing wrong with this code.
+
+---------------------------------------------------------------------------------------------------------
+Nothing to print anymore.
