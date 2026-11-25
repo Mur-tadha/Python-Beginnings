@@ -1,5 +1,5 @@
 """
-This program will ask the user for reivews, from 1-5 and then print the average review.
+This code will ask the user for reivews, from 1-5 and then print the average review.
 """
 
 rating = 5
