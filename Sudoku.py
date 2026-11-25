@@ -42,18 +42,6 @@ def print_in_chunks(lst, chunk_size=3):
     for i in range(0, len(lst), chunk_size):
         print(lst[i:i + chunk_size])
 
-"""
-lst: The list to be printed.
-chunk_size: The number of elements to print per line. 
-It has a default value of 3, meaning if you don't provide a 
-value for chunk_size, it will use 3 by default.
--------------------
-range(0, len(lst), chunk_size) generates a sequence of numbers starting from 0, 
-up to (but not including) the length of the list (len(lst)), 
-with a step size of chunk_size.
-i will take on values of 0, chunk_size, 2 * 
-chunk_size, etc., effectively moving in chunks through the list.
-"""
 
 myNumbers = [num0, num1, num2, num3, num4, num5, num6, num7, num8]
 x = ["X" for i in range(9)]
