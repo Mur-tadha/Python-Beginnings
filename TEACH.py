@@ -1,6 +1,5 @@
 #TO TEACH
-#The use of logging 
-#Use this instead of print
+# These are a few programs I wrote to learn about different topics in Python.
 import logging
 
 logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - \
