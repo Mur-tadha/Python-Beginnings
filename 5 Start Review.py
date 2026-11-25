@@ -1,5 +1,6 @@
+
 """
-This code will ask the user for reivews, from 1-5 and then print the average review.
+This code will ask the user to enter review ratings from 1 to 5 and then print the average rating.
 """
 
 rating = 5
