@@ -1,3 +1,7 @@
+# This is a 3x3 Sudoku game that randomly generates Sudoku puzzles.
+# The game first asks the user to choose an index from 0 to 8.
+# The indexes are arranged from left to right, starting from the top row.
+
 import random
 
 variables = [(f"num{i}: ", random.randint(1, 3)) for i in range(9)]
