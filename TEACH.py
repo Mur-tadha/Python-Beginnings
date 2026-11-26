@@ -1,5 +1,5 @@
 #TO TEACH
-# These are a few programs I wrote to learn about different topics in Python.
+# These are a few lines of code I wrote to learn about different topics in Python.
 import logging
 
 logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - \
