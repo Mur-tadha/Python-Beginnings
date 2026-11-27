@@ -1,3 +1,10 @@
+"""
+This is a Python debugging game that randomly selects questions from a
+text file. Players earn points based on their accuracy and response speed,
+with three difficulty levels. Player information and scores are saved
+in an Excel file using the openpyxl library.
+"""
+
 import random, datetime, time
 from openpyxl import Workbook, load_workbook
 
@@ -79,7 +86,7 @@ def game_level_print(game_level):
         return "Hard"
 game_level_choice = game_level_print(game_level)
 
-with open('c:/Users/Matrix A/Desktop/Python Codes/python_codes.txt', "r") as file:
+with open('python_codes.txt', "r") as file:
     print("Welcom to python debug game!")
     print("To make a choice enter: 1-Begin the game.  0-Exist the game.")
     
