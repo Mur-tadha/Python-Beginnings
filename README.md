@@ -7,6 +7,6 @@ The only thing worth mentioning is that the following four files belong to a sin
 - `main.py`
 - `new_workbook.xlsx`
 - `python_codes.txt`
-- `user_info.txt`
+
 
 All the remaining files are independent, standalone projects.
